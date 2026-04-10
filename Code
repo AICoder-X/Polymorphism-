@@ -1,0 +1,17 @@
+class Car:
+    def sound(self):
+        print("Car horn")
+
+class Bike:
+    def sound(self):
+        print("Bike horn")
+
+# Create objects of Car and Bike
+car_obj = Car()
+bike_obj = Bike()
+
+# Put them in a list and call sound() in a loop
+vehicles = [car_obj, bike_obj]
+
+for vehicle in vehicles:
+    vehicle.sound()
